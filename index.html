@@ -4,11 +4,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Walimatulurus — Rahaizad Long &amp; Nurul Hazimah</title>
+
+  <!-- META TAGS UNTUK PREVIEW WHATSAPP (OPEN GRAPH) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/" />
+  <meta property="og:title" content="Walimatulurus — Rahaizad Long &amp; Nurul Hazimah" />
+  <meta property="og:description" content="Sabtu, 12 Jun 2027 • 10:00 AM – 3:00 PM. Jemputan rasmi ke majlis perkahwinan." />
+  <meta property="og:image" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
+  <meta property="og:image:secure_url" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Walimatulurus — Rahaizad Long &amp; Nurul Hazimah" />
+  <meta name="twitter:description" content="Sabtu, 12 Jun 2027 • 10:00 AM – 3:00 PM." />
+  <meta name="twitter:image" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
+
   <style>
-    :root { --bg: #f5f0e8; --card: #ffffff; --ink: #241e1a; --muted: #6b5f56; --accent: #8c6239; --line: #e6ddd2; }
+    :root { --bg: #3d101e; --card: rgba(255, 255, 255, 0.90); --ink: #241e1a; --muted: #6b5f56; --accent: #8c6239; --line: #e6ddd2; }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: Arial, sans-serif; background: var(--bg); color: var(--ink); }
-    .wrap { max-width: 430px; margin: 0 auto; min-height: 100vh; background: var(--card); padding: 24px 18px 98px; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: var(--bg);
+      background-image: url('./assets/gambar2.jpeg');
+      background-size: cover;
+      background-position: center top;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 430px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--card);
+      padding: 24px 18px 98px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+      backdrop-filter: blur(2px);
+    }
     #cover { position: fixed; inset: 0; background: #261e18; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; z-index: 40; text-align: center; padding: 24px; }
     #cover small { letter-spacing: 2px; text-transform: uppercase; opacity: .8; }
     #cover h1 { margin: 0; font-size: 28px; }
@@ -18,17 +53,17 @@
     .section:first-child { border-top: 0; padding-top: 4px; }
     .muted { color: var(--muted); font-size: 14px; }
     .countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
-    .cd-box { background: var(--bg); border-radius: 10px; padding: 10px 6px; }
+    .cd-box { background: rgba(245, 240, 232, 0.92); border-radius: 10px; padding: 10px 6px; }
     .cd-box strong { display: block; font-size: 20px; }
     .slider { position: relative; border-radius: 14px; overflow: hidden; background: #1c1714; aspect-ratio: 4 / 3; }
     .slider img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .slider-controls { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 8px; }
-    .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; text-align: left; }
+    .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; text-align: left; background: rgba(255, 255, 255, 0.85); }
     .actions a { margin-left: 6px; padding: 6px 10px; font-size: 12px; }
     input, select, textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cfc4b8; border-radius: 10px; font-family: inherit; }
     .ucapan-item { border-bottom: 1px solid var(--line); padding: 10px 0; text-align: left; font-size: 14px; }
     .bar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 430px; background: #fff; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 10px 8px; z-index: 25; }
-    .bar button, .bar a { padding: 9px 4px; font-size: 12px; text-align: center; background: var(--bg); color: var(--ink); border-radius: 8px; }
+    .bar button, .bar a { padding: 9px 4px; font-size: 12px; text-align: center; background: #f5f0e8; color: var(--ink); border-radius: 8px; }
     .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.58); align-items: center; justify-content: center; padding: 16px; z-index: 50; }
     .modal.open { display: flex; }
     .box { background: #fff; width: 100%; max-width: 380px; border-radius: 14px; padding: 20px; text-align: center; max-height: 90vh; overflow-y: auto; }
@@ -195,6 +230,21 @@
       }
       tryNext();
     }
+
+    // Fallback automatik untuk background gambar2 kalau guna .jpg / .png / .jpeg
+    (function loadBgImage() {
+      const exts = [".jpeg", ".jpg", ".png", ".webp"];
+      let idx = 0;
+      function tryBg() {
+        if (idx >= exts.length) return;
+        const url = `${BASE}gambar2${exts[idx++]}`;
+        const probe = new Image();
+        probe.onload = () => { document.body.style.backgroundImage = `url('${url}')`; };
+        probe.onerror = tryBg;
+        probe.src = url + "?v=" + Date.now();
+      }
+      tryBg();
+    })();
 
     const music = document.getElementById("bg-music");
     const musicBtn = document.getElementById("musicBtn");
