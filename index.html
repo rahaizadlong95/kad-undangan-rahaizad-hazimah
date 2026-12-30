@@ -42,7 +42,7 @@
     <button id="openBtn" type="button">Buka Kad</button>
   </div>
 
-  <audio id="bg-music" src="assets/lagu.mp3" loop preload="metadata"></audio>
+  <audio id="bg-music" src="assets/lagu" loop preload="metadata"></audio>
 
   <main class="wrap">
     <section class="section">
@@ -67,7 +67,7 @@
 
     <section class="section">
       <div class="slider">
-        <img id="slideImg" src="assets/photo1.jpeg" alt="Gambar Rahaizad dan Nurul Hazimah" />
+        <img id="slideImg" src="assets/photo1" alt="Gambar Rahaizad dan Nurul Hazimah" />
       </div>
       <div class="slider-controls">
         <button type="button" class="btn-outline" id="prevSlide">Prev</button>
@@ -146,7 +146,7 @@
   <div id="qrModal" class="modal">
     <div class="box">
       <h3 style="margin-top:0;">Salam Kaut / Sumbangan</h3>
-      <img src="assets/qrbank.jpeg" alt="QR Bank" style="max-width:240px;width:100%;border-radius:10px;" />
+      <img src="assets/qrbank" alt="QR Bank" style="max-width:240px;width:100%;border-radius:10px;" />
       <p class="muted">Scan QR untuk sumbangan</p>
       <button type="button" class="btn-outline" style="width:100%;" onclick="toggleModal('qrModal', false)">Tutup</button>
     </div>
@@ -175,7 +175,7 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    const photos = ["assets/photo1.jpeg", "assets/photo2.jpeg", "assets/photo3.jpeg", "assets/photo4.jpeg"];
+    const photos = ["assets/photo1", "assets/photo2", "assets/photo3", "assets/photo4"];
     let slideIdx = 0;
     function renderSlide() {
       document.getElementById("slideImg").src = photos[slideIdx];
