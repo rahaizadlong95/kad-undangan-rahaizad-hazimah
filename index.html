@@ -3,36 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Walimatulurus — Rahaizad Long &amp; Nurul Hazimah</title>
+  <title>Walimatulurus</title>
 
-  <!-- META TAGS UNTUK PREVIEW WHATSAPP (OPEN GRAPH) -->
+  <!-- PREVIEW WHATSAPP (GAYA KOTAK KIRI - GAMBAR1) -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="kad-undangan-rahaizad-hazimah" />
   <meta property="og:url" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/" />
-  <meta property="og:title" content="Walimatulurus — Rahaizad Long &amp; Nurul Hazimah" />
-  <meta property="og:description" content="Sabtu, 12 Jun 2027 • 10:00 AM – 3:00 PM. Jemputan rasmi ke majlis perkahwinan." />
+  <meta property="og:title" content="Walimatulurus" />
+  <meta property="og:description" content="Anda dijemput hadir ke majlis Walimatulurus Rahaizad Long &amp; Nurul Hazimah pada 12 Jun 2027 (10:00 AM – 3:00 PM)." />
   <meta property="og:image" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
   <meta property="og:image:secure_url" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
-  <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
 
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Walimatulurus — Rahaizad Long &amp; Nurul Hazimah" />
-  <meta name="twitter:description" content="Sabtu, 12 Jun 2027 • 10:00 AM – 3:00 PM." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Walimatulurus" />
+  <meta name="twitter:description" content="Anda dijemput hadir ke majlis Walimatulurus Rahaizad Long &amp; Nurul Hazimah pada 12 Jun 2027." />
   <meta name="twitter:image" content="https://rahaizadlong95.github.io/kad-undangan-rahaizad-hazimah/assets/gambar1.jpeg" />
 
   <style>
-    :root { --bg: #3d101e; --card: rgba(255, 255, 255, 0.90); --ink: #241e1a; --muted: #6b5f56; --accent: #8c6239; --line: #e6ddd2; }
+    :root { --bg: #3d101e; --card: rgba(255, 255, 255, 0.92); --ink: #241e1a; --muted: #6b5f56; --accent: #8c6239; --line: #e6ddd2; }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background-color: var(--bg);
-      background-image: url('./assets/gambar2.jpeg');
-      background-size: cover;
-      background-position: center top;
-      background-attachment: fixed;
-      background-repeat: no-repeat;
       color: var(--ink);
     }
     .wrap {
@@ -42,12 +35,65 @@
       background: var(--card);
       padding: 24px 18px 98px;
       box-shadow: 0 10px 30px rgba(0,0,0,.22);
-      backdrop-filter: blur(2px);
     }
-    #cover { position: fixed; inset: 0; background: #261e18; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; z-index: 40; text-align: center; padding: 24px; }
-    #cover small { letter-spacing: 2px; text-transform: uppercase; opacity: .8; }
-    #cover h1 { margin: 0; font-size: 28px; }
-    button, .btn { display: inline-block; text-decoration: none; padding: 10px 16px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font-weight: bold; cursor: pointer; font-size: 14px; }
+
+    /* COVER PERTAMA: GAMBAR2 DI TENGAH + BUTANG BUKA */
+    #cover {
+      position: fixed;
+      inset: 0;
+      background: #1b0910;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 40;
+      padding: 16px;
+    }
+    .cover-card {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      height: min(86vh, 760px);
+      border-radius: 18px;
+      overflow: hidden;
+      background-color: #3d101e;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 18px 45px rgba(0,0,0,.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    .cover-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(24, 6, 12, 0.85), rgba(24, 6, 12, 0.15) 45%, rgba(24, 6, 12, 0.35));
+    }
+    .cover-cta {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+    .cover-cta h1 {
+      margin: 0;
+      color: #fff;
+      font-size: 24px;
+      text-shadow: 0 2px 10px rgba(0,0,0,.5);
+    }
+    .cover-cta p {
+      margin: 0 0 4px;
+      color: #f6ead6;
+      font-size: 13px;
+    }
+
+    button, .btn { display: inline-block; text-decoration: none; padding: 11px 18px; border: 0; border-radius: 10px; background: var(--accent); color: #fff; font-weight: bold; cursor: pointer; font-size: 14px; }
     .btn-outline { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
     .section { border-top: 1px solid var(--line); padding: 18px 0; text-align: center; }
     .section:first-child { border-top: 0; padding-top: 4px; }
@@ -58,316 +104,10 @@
     .slider { position: relative; border-radius: 14px; overflow: hidden; background: #1c1714; aspect-ratio: 4 / 3; }
     .slider img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .slider-controls { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 8px; }
-    .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; text-align: left; background: rgba(255, 255, 255, 0.85); }
+    .list-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; text-align: left; background: rgba(255, 255, 255, 0.88); }
     .actions a { margin-left: 6px; padding: 6px 10px; font-size: 12px; }
-    input, select, textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cfc4b8; border-radius: 10px; font-family: inherit; }
+    input, select, textarea { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #cfc4b8; border-radius: 10px; font-family: inherit; background: rgba(255,255,255,0.96); }
     .ucapan-item { border-bottom: 1px solid var(--line); padding: 10px 0; text-align: left; font-size: 14px; }
     .bar { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 430px; background: #fff; border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 10px 8px; z-index: 25; }
     .bar button, .bar a { padding: 9px 4px; font-size: 12px; text-align: center; background: #f5f0e8; color: var(--ink); border-radius: 8px; }
-    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.58); align-items: center; justify-content: center; padding: 16px; z-index: 50; }
-    .modal.open { display: flex; }
-    .box { background: #fff; width: 100%; max-width: 380px; border-radius: 14px; padding: 20px; text-align: center; max-height: 90vh; overflow-y: auto; }
-    #musicBtn { position: fixed; top: 12px; right: 12px; z-index: 30; padding: 6px 10px; font-size: 12px; background: rgba(255,255,255,.92); }
-    .debug-note { margin-top: 8px; font-size: 12px; color: #8a2c2c; word-break: break-all; }
-  </style>
-</head>
-<body>
-  <div id="cover">
-    <small>Walimatulurus</small>
-    <h1>Rahaizad Long &amp; Nurul Hazimah</h1>
-    <p>Sabtu, 12 Jun 2027 &bull; 10:00 AM – 3:00 PM</p>
-    <button id="openBtn" type="button">Buka Kad</button>
-  </div>
-
-  <audio id="bg-music" loop preload="metadata"></audio>
-
-  <main class="wrap">
-    <section class="section">
-      <p class="muted">Assalamualaikum wbt.</p>
-      <p class="muted"><strong>Rahmad Long &amp; Nor Dalilah</strong><br />dengan segala hormatnya menjemput ke majlis perkahwinan</p>
-      <h2 style="margin:8px 0;">Rahaizad Long &amp; Nurul Hazimah</h2>
-      <p><strong>Tarikh:</strong> Sabtu, 12 Jun 2027</p>
-      <p><strong>Masa:</strong> 10:00 AM – 3:00 PM</p>
-      <p class="muted">Atur cara bermula jam 10:00 pagi hingga 3:00 petang.</p>
-      <a class="btn" href="https://maps.app.goo.gl/DgR8LsBDQWQtS2rc7" target="_blank" rel="noopener">Buka Google Maps</a>
-    </section>
-
-    <section class="section">
-      <h3 style="margin:0;">Menanti Hari</h3>
-      <div class="countdown">
-        <div class="cd-box"><strong id="cdDays">0</strong><span class="muted">Hari</span></div>
-        <div class="cd-box"><strong id="cdHours">0</strong><span class="muted">Jam</span></div>
-        <div class="cd-box"><strong id="cdMins">0</strong><span class="muted">Minit</span></div>
-        <div class="cd-box"><strong id="cdSecs">0</strong><span class="muted">Saat</span></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="slider">
-        <img id="slideImg" alt="Gambar Rahaizad dan Nurul Hazimah" />
-      </div>
-      <div id="slideDebug" class="debug-note"></div>
-      <div class="slider-controls">
-        <button type="button" class="btn-outline" id="prevSlide">Prev</button>
-        <span class="muted" id="slideCounter">1 / 4</span>
-        <button type="button" class="btn-outline" id="nextSlide">Next</button>
-      </div>
-    </section>
-
-    <section class="section">
-      <h3 style="margin:0 0 8px;">Hubungi &amp; Bantuan</h3>
-      <div class="list-row">
-        <div><strong>Rahzuan</strong><div class="muted">Adik 1</div></div>
-        <div class="actions">
-          <a class="btn" href="https://api.whatsapp.com/send?phone=601137706871" target="_blank" rel="noopener">WA</a>
-          <a class="btn btn-outline" href="tel:+601137706871">Call</a>
-        </div>
-      </div>
-      <div class="list-row">
-        <div><strong>Rahimee</strong><div class="muted">Adik 2</div></div>
-        <div class="actions">
-          <a class="btn" href="https://api.whatsapp.com/send?phone=601172360801" target="_blank" rel="noopener">WA</a>
-          <a class="btn btn-outline" href="tel:+601172360801">Call</a>
-        </div>
-      </div>
-      <div class="list-row">
-        <div><strong>Nor Dalilah</strong><div class="muted">Ibu</div></div>
-        <div class="actions">
-          <a class="btn" href="https://api.whatsapp.com/send?phone=601139548280" target="_blank" rel="noopener">WA</a>
-          <a class="btn btn-outline" href="tel:+601139548280">Call</a>
-        </div>
-      </div>
-      <div class="list-row">
-        <div><strong>Rahmad Long</strong><div class="muted">Abah</div></div>
-        <div class="actions">
-          <a class="btn" href="https://api.whatsapp.com/send?phone=601117607793" target="_blank" rel="noopener">WA</a>
-          <a class="btn btn-outline" href="tel:+601117607793">Call</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <h3 style="margin:0 0 8px;">Ucapan Tetamu</h3>
-      <form id="ucapanForm">
-        <input id="uNama" placeholder="Nama anda" required />
-        <textarea id="uTeks" rows="3" placeholder="Tulis ucapan..." required></textarea>
-        <button type="submit" style="width:100%;">Hantar Ucapan</button>
-      </form>
-      <div id="senaraiUcapan" style="margin-top:14px;">Memuatkan ucapan...</div>
-    </section>
-  </main>
-
-  <nav class="bar">
-    <button type="button" onclick="toggleModal('rsvpModal', true)">RSVP</button>
-    <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Walimatulurus+Rahaizad+Long+%26+Nurul+Hazimah&dates=20270612T020000Z/20270612T070000Z&ctz=Asia/Kuala_Lumpur&location=https://maps.app.goo.gl/DgR8LsBDQWQtS2rc7" target="_blank" rel="noopener">Kalendar</a>
-    <a href="https://maps.app.goo.gl/DgR8LsBDQWQtS2rc7" target="_blank" rel="noopener">Lokasi</a>
-    <button type="button" onclick="toggleModal('qrModal', true)">QR / Hadiah</button>
-  </nav>
-
-  <button id="musicBtn" type="button" class="btn-outline">Lagu: On</button>
-
-  <div id="rsvpModal" class="modal">
-    <div class="box">
-      <h3 style="margin-top:0;">RSVP Kehadiran</h3>
-      <form id="rsvpForm">
-        <input id="rNama" placeholder="Nama penuh" required />
-        <input id="rTel" type="tel" placeholder="No. telefon (cth: 01137706871)" required />
-        <select id="rHadir">
-          <option value="Hadir">Hadir</option>
-          <option value="Tidak Hadir">Tidak Hadir</option>
-        </select>
-        <input id="rJumlah" type="number" min="1" value="1" required />
-        <button type="submit" style="width:100%;margin-bottom:8px;">Hantar RSVP</button>
-        <button type="button" class="btn-outline" style="width:100%;" onclick="toggleModal('rsvpModal', false)">Tutup</button>
-      </form>
-    </div>
-  </div>
-
-  <div id="qrModal" class="modal">
-    <div class="box">
-      <h3 style="margin-top:0;">Salam Kaut / Sumbangan</h3>
-      <img id="qrImg" alt="QR Bank" style="max-width:240px;width:100%;border-radius:10px;" />
-      <div id="qrDebug" class="debug-note"></div>
-      <p class="muted">Scan QR untuk sumbangan</p>
-      <button type="button" class="btn-outline" style="width:100%;" onclick="toggleModal('qrModal', false)">Tutup</button>
-    </div>
-  </div>
-
-  <script>
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwrLn97lCuOLZH3uUSZ-Atgx3yRx5AXAA8CbcepZTc3qs3goxuEwGqnrvQf_1MInM2JUw/exec";
-    const BASE = "./assets/";
-
-    function candidatesFor(baseName, exts) {
-      return exts.map(ext => `${BASE}${baseName}${ext}`);
-    }
-
-    function setMediaWithFallback(el, candidates, debugEl, onFound) {
-      let idx = 0;
-      function tryNext() {
-        if (idx >= candidates.length) {
-          if (debugEl) debugEl.textContent = "Tak jumpa fail: " + candidates.join(" | ");
-          return;
-        }
-        const url = candidates[idx++];
-        if (el.tagName === "AUDIO") {
-          el.src = url;
-          el.load();
-          el.onerror = tryNext;
-          el.oncanplay = () => {
-            if (debugEl) debugEl.textContent = "";
-            if (onFound) onFound(url);
-          };
-          return;
-        }
-        const probe = new Image();
-        probe.onload = () => {
-          el.src = url;
-          if (debugEl) debugEl.textContent = "";
-          if (onFound) onFound(url);
-        };
-        probe.onerror = tryNext;
-        probe.src = url + "?v=" + Date.now();
-      }
-      tryNext();
-    }
-
-    // Fallback automatik untuk background gambar2 kalau guna .jpg / .png / .jpeg
-    (function loadBgImage() {
-      const exts = [".jpeg", ".jpg", ".png", ".webp"];
-      let idx = 0;
-      function tryBg() {
-        if (idx >= exts.length) return;
-        const url = `${BASE}gambar2${exts[idx++]}`;
-        const probe = new Image();
-        probe.onload = () => { document.body.style.backgroundImage = `url('${url}')`; };
-        probe.onerror = tryBg;
-        probe.src = url + "?v=" + Date.now();
-      }
-      tryBg();
-    })();
-
-    const music = document.getElementById("bg-music");
-    const musicBtn = document.getElementById("musicBtn");
-    const audioCandidates = candidatesFor("lagu", [".mp3", ".m4a", ".mp3.mp3", ""]);
-    setMediaWithFallback(music, audioCandidates, null);
-
-    async function toggleMusic(forcePlay = false) {
-      try {
-        if (forcePlay || music.paused) {
-          await music.play();
-          musicBtn.textContent = "Lagu: On";
-        } else {
-          music.pause();
-          musicBtn.textContent = "Lagu: Off";
-        }
-      } catch {
-        musicBtn.textContent = "Tap Lagu";
-      }
-    }
-
-    document.getElementById("openBtn").addEventListener("click", () => {
-      document.getElementById("cover").style.display = "none";
-      toggleMusic(true);
-    });
-
-    musicBtn.addEventListener("click", () => toggleMusic(false));
-
-    document.addEventListener("pointerdown", () => {
-      if (music.paused && document.getElementById("cover").style.display === "none") {
-        toggleMusic(true);
-      }
-    }, { once: true });
-
-    function toggleModal(id, open) {
-      document.getElementById(id).classList.toggle("open", open);
-    }
-
-    const targetDate = new Date("2027-06-12T10:00:00+08:00").getTime();
-    function updateCountdown() {
-      const diff = Math.max(0, targetDate - Date.now());
-      document.getElementById("cdDays").textContent = Math.floor(diff / 86400000);
-      document.getElementById("cdHours").textContent = Math.floor((diff % 86400000) / 3600000);
-      document.getElementById("cdMins").textContent = Math.floor((diff % 3600000) / 60000);
-      document.getElementById("cdSecs").textContent = Math.floor((diff % 60000) / 1000);
-    }
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-
-    const photoNames = ["photo1", "photo2", "photo3", "photo4"];
-    const photoExts = [".jpeg", ".jpg", ".png", ".webp", ".jpeg.jpeg", ".jpg.jpg"];
-    let slideIdx = 0;
-
-    function renderSlide() {
-      const img = document.getElementById("slideImg");
-      const dbg = document.getElementById("slideDebug");
-      document.getElementById("slideCounter").textContent = `${slideIdx + 1} / ${photoNames.length}`;
-      setMediaWithFallback(img, candidatesFor(photoNames[slideIdx], photoExts), dbg);
-    }
-
-    document.getElementById("prevSlide").onclick = () => {
-      slideIdx = (slideIdx - 1 + photoNames.length) % photoNames.length;
-      renderSlide();
-    };
-    document.getElementById("nextSlide").onclick = () => {
-      slideIdx = (slideIdx + 1) % photoNames.length;
-      renderSlide();
-    };
-
-    renderSlide();
-    setMediaWithFallback(
-      document.getElementById("qrImg"),
-      candidatesFor("qrbank", [".jpeg", ".jpg", ".png", ".webp", ".jpeg.jpeg"]),
-      document.getElementById("qrDebug")
-    );
-
-    async function muatUcapan() {
-      const box = document.getElementById("senaraiUcapan");
-      try {
-        const res = await fetch(SCRIPT_URL);
-        const list = await res.json();
-        box.innerHTML = list.length
-          ? list.map(i => `<div class="ucapan-item"><strong>${i.nama}</strong><br>${i.ucapan}</div>`).join("")
-          : "<p class='muted'>Belum ada ucapan lagi.</p>";
-      } catch {
-        box.innerHTML = "<p class='muted'>Gagal memuatkan ucapan buat masa ini.</p>";
-      }
-    }
-
-    async function hantar(payload) {
-      await fetch(SCRIPT_URL, {
-        method: "POST",
-        mode: "no-cors",
-        body: JSON.stringify(payload)
-      });
-    }
-
-    document.getElementById("rsvpForm").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      await hantar({
-        type: "rsvp",
-        nama: document.getElementById("rNama").value,
-        telefon: document.getElementById("rTel").value,
-        kehadiran: document.getElementById("rHadir").value,
-        jumlah: document.getElementById("rJumlah").value
-      });
-      alert("Terima kasih! RSVP telah direkodkan.");
-      e.target.reset();
-      toggleModal("rsvpModal", false);
-    });
-
-    document.getElementById("ucapanForm").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      await hantar({
-        type: "ucapan",
-        nama: document.getElementById("uNama").value,
-        ucapan: document.getElementById("uTeks").value
-      });
-      alert("Ucapan berjaya dihantar!");
-      e.target.reset();
-      muatUcapan();
-    });
-
-    muatUcapan();
-  </script>
-</body>
-</html>
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.62); align-
